@@ -2,7 +2,7 @@ Network analysis based on [Zinoviev, Dmitry. Complex Network Analysis in Python 
 
 | Package Used | version |
 | --- | ---|
-| python | 3.6.5 |
+| python | 3.6.9 |
 | networkx | 2.1 |
 | matplotlib | 2.0.2 | 
 | community | 0.10 |
