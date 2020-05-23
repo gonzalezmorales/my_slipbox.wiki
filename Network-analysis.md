@@ -1,4 +1,4 @@
-Network analysis based on Zinoviev, Dmitry. Complex Network Analysis in Python . Pragmatic Bookshelf. Kindle Edition. 
+Network analysis based on [Zinoviev, Dmitry. Complex Network Analysis in Python . Pragmatic Bookshelf. Kindle Edition.](https://www.amazon.com/Complex-Network-Analysis-Python-Recognize-ebook/dp/B079ZN9K5M) 
 
 | Package Used | version |
 | --- | ---|
